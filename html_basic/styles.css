@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui,-apple-system,"Segoe UI",Arial,sans-serif; color:#1e293b; background:#f8fafc; line-height:1.65; }
+header { background:#0f172a; }
+header ul { list-style:none; margin:0 auto; padding:0 20px; max-width:860px; display:flex; gap:8px; }
+header a { display:block; color:#e2e8f0; text-decoration:none; padding:14px 16px; }
+header a:hover { background:#1e293b; color:#fff; }
+main { max-width:860px; margin:0 auto; padding:32px 20px; }
+table { border-collapse:collapse; margin:20px 0; background:#fff; }
+th, td { border:1px solid #cbd5e1; padding:8px 16px; text-align:left; }
+th { background:#eff6ff; }
+aside { color:#64748b; font-style:italic; }
+footer { text-align:center; color:#64748b; padding:24px 20px 40px; }
+a { color:#2563eb; }
+a:focus-visible { outline:3px solid #93c5fd; outline-offset:2px; }
